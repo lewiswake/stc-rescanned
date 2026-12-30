@@ -20,9 +20,9 @@ document.addEventListener("DOMContentLoaded", async () => {
 
   const totalIssuesInRun = 223;
   const totalPagesInRun = 7520;
-  const manualScannedPages = 6880;
-  const manualScannedIssues = 203;
-  const lastUpdatedDate = "November 3, 2026";
+  const manualScannedPages = 6944;
+  const manualScannedIssues = 205;
+  const lastUpdatedDate = "December 30, 2026";
 
   const highBase =
     "https://archive.org/download/sonic-the-comic-high-resolution-scans";
